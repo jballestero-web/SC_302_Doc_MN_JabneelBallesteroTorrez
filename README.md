@@ -1,2 +1,18 @@
-# SC_302_Doc_MN_JabneelBallesteroTorrez
+# SC\_302\_Doc\_MN\_JabneelBallesteroTorrez
+
 Repositorio prueba
+
+
+
+
+
+\--------------------------------------------------------------------------------------------
+
+
+
+Esta es la primera version y practica con GitHub y GitBash.
+
+
+
+jballestero.
+
